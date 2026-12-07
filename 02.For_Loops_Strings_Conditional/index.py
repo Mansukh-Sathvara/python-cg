@@ -1,4 +1,4 @@
-q23
+#q23
 total = 0
 for i in range(5):
     num = int(input("Enter a num: "))
@@ -52,37 +52,36 @@ count_spaces = 0
 count_special = 0
 
 n = input("Enter a string ")
-for character in n
-	if character.isupper()
-		count_uppercase += 1
-	elif character.islower()
-		count_lowercase += 1
-	elif character.isdigit()
-		count_digits += 1
-	elif character.isspace()
-		count_spaces += 1
-	else:
-		count_special += 1
-		      
+for character in n:
+    if character.isupper():
+        count_uppercase += 1
+    elif character.islower():
+        count_lowercase += 1
+    elif character.isdigit():
+        count_digits += 1
+    elif character.isspace():
+        count_spaces += 1
+    else:
+        count_special += 1
+
 print("Uppercase", count_uppercase)
 print("Lowercase", count_lowercase)
 print("Digits", count_digits)
 print("Spaces", count_spaces)
 print("Special characters", count_special)
 
-if count_uppercase > count_lowercase and count_uppercase > count_digits and	count_uppercase > count_special and count_uppercase > count_spaces
-	print("studentuppercase")
-elif count_lowercase > count_uppercase and 	count_uppercase > count_digits and count_lowercase > count_spaces and count_lowercase >count_special
-	print("studentlowercase")
-elif count_spaces > count_uppercase and count_spaces > count_lowercase and count_spaces > count_spaces and count_spaces > count_digits
-	print("studentcount_spaces")	
-elif count_special > count_uppercase and  count_special > count_lowercase and  count_special > count_digits and count_special > count_spaces
-	print("studentcount_special")
-elif count_digits > count_uppercase and count_digits > count_lowercase and count_digits > count_special and count_digits > count_spaces
-	print("studentcount_digits")
+if count_uppercase > count_lowercase and count_uppercase > count_digits and count_uppercase > count_special and count_uppercase > count_spaces:
+    print("studentuppercase")
+elif count_lowercase > count_uppercase and count_lowercase > count_digits and count_lowercase > count_spaces and count_lowercase > count_special:
+    print("studentlowercase")
+elif count_spaces > count_uppercase and count_spaces > count_lowercase and count_spaces > count_digits and count_spaces > count_special:
+    print("studentcount_spaces")
+elif count_special > count_uppercase and count_special > count_lowercase and count_special > count_digits and count_special > count_spaces:
+    print("studentcount_special")
+elif count_digits > count_uppercase and count_digits > count_lowercase and count_digits > count_special and count_digits > count_spaces:
+    print("studentcount_digits")
 else:
-	print("Tie")
-    
+    print("Tie")
 
 #q2
 excellent=0

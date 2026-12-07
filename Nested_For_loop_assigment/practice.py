@@ -123,18 +123,47 @@ for i in range(1,6):
     print() 
 
 #q17
+num=1
+for i in range(1, 4):
+    for j in range(1,4):
+        print(num, end=" ")
+        num += 1
+    print()
 
+# or ##
 
+num=1
+for i in range(3):
+    for j in range(3):
+        print(num, end=" ")
+        num += 1
+    print()
 
+#q18
+n=1
+for i in range(4):
+    for j in range(5):
+        print(n, end=" ")
+        n += 1
+    print()    
 
+n=1
+for i in range(1,5):
+    for j in range(1,6):
+        print(n, end=" ")
+        n += 1
+    print()   
 
+#q19
+for i in range(1,4):
+    for j in range(1,4):
+        print("(",i,",",j,")", end=" ")
+    print()    
 
-
-
-
-
-
-
+#20
+for i in range(1,4):
+    for j in range(1,4):
+        print(i,j) 
 
 #q21
 for i in range(1,11):
@@ -169,4 +198,15 @@ for i in range(n,0,-1):
 for i in range(1,6):
     for j in range(1,6):
         print(i,end=" ")
-    print()    
+    print()
+
+
+i=1
+while i<=10 :
+    print(i*2)
+    i+=1
+
+i=2
+while i<=20 :
+    print(i)
+    i+=2
